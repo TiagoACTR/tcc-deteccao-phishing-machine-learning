@@ -99,6 +99,12 @@ python main.py
 
 Os modelos foram avaliados por meio de validação cruzada estratificada (5 folds), comparados pelas métricas de Acurácia, Precisão, Recall e F1-Score, com intervalo de confiança de 95%.
 
+| Modelo | Acurácia | Precisão | Recall | F1-Score |
+| :--- | :---: | :---: | :---: | :---: |
+| **LinearSVC** | 0,9893 | 0,9885 | 0,9910 | 0,9898 |
+| **RandomForest** | 0,9786 | 0,9874 | 0,9712 | 0,9793 |
+| **MultinomialNB** | 0,9752 | 0,9895 | 0,9626 | 0,9758 |
+
 ![Matriz de confusão Multinomial NB](results/MultinominalNB.png)
 
 ![Matriz de confusão Random Forest](results/RandomForest.png)
